@@ -10,8 +10,11 @@
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "sqlite3": "^5.1.7"
+    "express": "^4.22.3",
+    "sqlite3": "^6.0.1"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "tar": "^8.0.5"
+  }
 }
